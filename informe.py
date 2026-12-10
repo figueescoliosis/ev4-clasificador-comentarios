@@ -7,7 +7,8 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Pt, RGBColor
+from docx.shared import Cm, Pt, RGBColor
+import gzip
 
 R = json.load(open("resultados.json", encoding="utf-8"))
 CI = json.load(open("evidencias/ci.json", encoding="utf-8")) if os.path.exists("evidencias/ci.json") else {}
@@ -25,10 +26,44 @@ pct = lambda v: f"{v * 100:.2f} %".replace(".", ",")
 n = lambda v, d=1: f"{v:.{d}f}".replace(".", ",")
 leer = lambda ruta: open(ruta, encoding="utf-8").read().strip() if os.path.exists(ruta) else "(pendiente)"
 
+ROJO = RGBColor(0xEB, 0x2E, 0x2A)  # rojo INACAP (mismo del informe de la Ev3)
 doc = Document()
+for sec in doc.sections:
+    sec.top_margin = sec.bottom_margin = Cm(2.5); sec.left_margin = sec.right_margin = Cm(2.5)
 st = doc.styles["Normal"]
 st.font.name = "Calibri"
+st.element.rPr.rFonts.set(qn("w:eastAsia"), "Calibri")
 st.font.size = Pt(11)
+st.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+st.paragraph_format.line_spacing = 1.15
+for nombre, tam in [("Heading 1", 16), ("Heading 2", 13)]:
+    hs = doc.styles[nombre]
+    hs.font.name = "Calibri"; hs.font.size = Pt(tam); hs.font.bold = True; hs.font.color.rgb = ROJO
+    rf = hs.element.rPr.rFonts
+    for a in ("w:asciiTheme", "w:hAnsiTheme", "w:eastAsiaTheme", "w:cstheme"):
+        rf.attrib.pop(qn(a), None)
+    rf.set(qn("w:ascii"), "Calibri"); rf.set(qn("w:hAnsi"), "Calibri")
+    hs.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
+
+
+def campo_pagina(par):
+    for tipo, txt in (("begin", None), (None, "PAGE"), ("end", None)):
+        r = par.add_run()
+        if tipo:
+            e = OxmlElement("w:fldChar"); e.set(qn("w:fldCharType"), tipo)
+        else:
+            e = OxmlElement("w:instrText"); e.set(qn("xml:space"), "preserve"); e.text = txt
+        r._r.append(e); r.font.size = Pt(9)
+
+
+sec = doc.sections[0]
+sec.different_first_page_header_footer = True  # la portada va sin encabezado ni pie
+hp = sec.header.paragraphs[0]; hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+hp.add_run().add_picture("evidencias/logo_inacap.png", width=Cm(5))
+fp = sec.footer.paragraphs[0]; fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+r = fp.add_run("Machine Learning  ·  Evaluación Sumativa 4  ·  Benjamín Figueroa – Raphael Cid  ·  Página ")
+r.font.size = Pt(9); r.font.color.rgb = RGBColor(0x59, 0x59, 0x59)
+campo_pagina(fp)
 
 
 def sombrear(celda, color):
@@ -44,17 +79,19 @@ def tabla(enc, filas, resaltar=None, chica=False):
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for c, txt in zip(t.rows[0].cells, enc):
         c.text = ""
-        r = c.paragraphs[0].add_run(txt); r.bold = True
+        c.paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.LEFT
+        r = c.paragraphs[0].add_run(txt); r.bold = True; r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
         if chica: r.font.size = Pt(8.5)
-        sombrear(c, "D9E2F3")
+        sombrear(c, "EB2E2A")
     for i, f in enumerate(filas):
         cells = t.add_row().cells
         for c, txt in zip(cells, f):
             c.text = ""
+            c.paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.LEFT
             r = c.paragraphs[0].add_run(str(txt))
             if chica: r.font.size = Pt(8.5)
             if resaltar is not None and i == resaltar:
-                r.bold = True; sombrear(c, "E2EFDA")
+                r.bold = True; sombrear(c, "FBE9E7")
     doc.add_paragraph()
     return t
 
@@ -69,7 +106,7 @@ def consola(texto, titulo=None):
     c.text = ""
     for i, linea in enumerate(texto.splitlines()):
         p = c.paragraphs[0] if i == 0 else c.add_paragraph()
-        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.space_after = Pt(0); p.alignment = WD_ALIGN_PARAGRAPH.LEFT
         r = p.add_run(linea); r.font.name = "Consolas"; r.font.size = Pt(7.5)
     doc.add_paragraph()
 
@@ -92,10 +129,19 @@ def vinetas(items):
 
 
 # ------------------------------------------------------------------ portada
-for _ in range(4):
+for _ in range(2):
     doc.add_paragraph()
-for txt, tam, neg in [("Evaluación Sumativa 4", 26, True),
-                      ("Implementación en producción del clasificador LSTM de comentarios", 16, False),
+lp = doc.add_paragraph(); lp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+lp.add_run().add_picture("evidencias/logo_inacap.png", width=Cm(11))
+for _ in range(3):
+    doc.add_paragraph()
+tp = doc.add_paragraph(); tp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+r = tp.add_run("Evaluación Sumativa 4"); r.font.size = Pt(30); r.font.color.rgb = ROJO
+borde = OxmlElement("w:pBdr"); b = OxmlElement("w:bottom")
+for k, v in (("w:val", "single"), ("w:sz", "6"), ("w:space", "6"), ("w:color", "595959")):
+    b.set(qn(k), v)
+borde.append(b); tp._p.get_or_add_pPr().append(borde)
+for txt, tam, neg in [("Implementación en producción del clasificador LSTM de comentarios", 14, False),
                       ("", 11, False),
                       ("Asignatura: Machine Learning (TIEL26)", 12, False),
                       ("Unidad de aprendizaje: Implementación modelo Deep Learning", 12, False),
@@ -106,6 +152,19 @@ for txt, tam, neg in [("Evaluación Sumativa 4", 26, True),
                       ("Fecha: 10 de diciembre de 2026", 12, False)]:
     par = doc.add_paragraph(); par.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = par.add_run(txt); r.font.size = Pt(tam); r.bold = neg
+doc.add_page_break()
+
+# índice de contenidos (Word lo completa al abrir: clic derecho > Actualizar campo)
+ip = doc.add_paragraph(); r = ip.add_run("Índice"); r.bold = True; r.font.size = Pt(16); r.font.color.rgb = ROJO
+par = doc.add_paragraph()
+for tipo, txt in (("begin", None), (None, 'TOC \\o "1-2" \\h \\z \\u'), ("separate", None), ("end", None)):
+    r = par.add_run()
+    if tipo:
+        e = OxmlElement("w:fldChar"); e.set(qn("w:fldCharType"), tipo)
+        if tipo == "begin": e.set(qn("w:dirty"), "true")
+    else:
+        e = OxmlElement("w:instrText"); e.set(qn("xml:space"), "preserve"); e.text = txt
+    r._r.append(e)
 doc.add_page_break()
 
 # ------------------------------------------------------------------ 1. punto de partida
@@ -195,11 +254,24 @@ p(f"Criterios: calidad = accuracy ≥ {pct(R['acc_base'] - 0.02)} (base − 2 pp
   f"{n(R['ref_tflite_f32_kb'] / 2)} KB.")
 orden = list(T.values())
 ok = lambda b: "✔" if b else "✘"
-tabla(["Variante", "Acc. X_test", "Dif. vs base", "Tamaño", "% ref.", "Media", "p95", "Calidad", "Veloc.", "Recursos"],
-      [[f["variante"], pct(f["accuracy"]), f"{n(f['dif_pp'], 2)} pp", f"{n(f['tam_kb'])} KB", f"{n(f['pct_ref'])} %",
-        f"{n(f['lat_media_ms'], 2)} ms", f"{n(f['lat_p95_ms'], 2)} ms", ok(f["ok_calidad"]),
-        ok(f["ok_velocidad"]), ok(f["ok_recursos"])] for f in orden],
+ARCH = {"Base Keras (.keras, con optimizador)": "modelo_resenas_unidad3.keras",
+        "TFLite float32 (referencia)": "artefactos/modelo_f32.tflite",
+        "TFLite dynamic range (int8)": "artefactos/modelo_dr.tflite", "TFLite float16": "artefactos/modelo_f16.tflite",
+        "Poda 50 % + fine-tuning (.keras)": "artefactos/podado_50.keras",
+        "Poda 80 % + fine-tuning (.keras)": "artefactos/podado_80.keras",
+        "Poda 95 % + fine-tuning (.keras)": "artefactos/podado_95.keras",
+        "ONNX float32 (ONNX Runtime)": "artefactos/modelo.onnx", OXR["variante"]: "artefactos/modelo_recortado.onnx",
+        ELEG["variante"]: "artefactos/modelo_int8.onnx"}
+gzkb = lambda v: f"{n(len(gzip.compress(open(ARCH[v], 'rb').read())) / 1024)}"
+tabla(["Variante", "Acc. X_test", "Δ vs base", "Tamaño (KB)", "Tamaño gzip (KB)", "% ref.", "Media (ms)", "p95 (ms)",
+       "Calidad / Veloc. / Recursos", "¿Cumple los 3?"],
+      [[f["variante"], pct(f["accuracy"]), f"{n(f['dif_pp'], 2)} pp", n(f["tam_kb"]), gzkb(f["variante"]),
+        f"{n(f['pct_ref'])} %", n(f["lat_media_ms"], 2), n(f["lat_p95_ms"], 2),
+        f"{ok(f['ok_calidad'])} {ok(f['ok_velocidad'])} {ok(f['ok_recursos'])}",
+        "Sí" if f["ok_calidad"] and f["ok_velocidad"] and f["ok_recursos"] else "No"] for f in orden],
       resaltar=orden.index(ELEG), chica=True)
+p("El tamaño gzip de las variantes .keras incluye el estado del optimizador (Adam); para la poda, la tabla de la "
+  "sección 2.2 muestra el gzip de solo los pesos, que es donde se ve el efecto de los ceros.")
 p("Variante elegida: ONNX int8 dinámico con embedding recortado (modelo.onnx, "
   f"{n(ELEG['tam_kb'])} KB).", None).runs[0].bold = True
 vinetas([
@@ -299,6 +371,18 @@ p("El vectorizado replica TextVectorization sin TensorFlow: pasa a minúsculas, 
   "Un detalle encontrado: tf.strings.lower solo pasa a minúsculas las letras ASCII, así que 'ÉXITO' queda 'Éxito' "
   "y no 'éxito'. Si el servicio usara str.lower() de Python, esas palabras tendrían otro índice; por eso se trabaja "
   "sobre los bytes UTF-8 igual que TensorFlow.")
+p("Instrucciones para ejecutar el servicio (local, Windows/Linux/macOS con Python 3.10 o superior):", None).runs[0].bold = True
+consola("git clone https://github.com/figueescoliosis/ev4-clasificador-comentarios.git\n"
+        "cd ev4-clasificador-comentarios          (o descomprimir el .zip entregado y entrar a la carpeta)\n"
+        "python -m venv .venv\n"
+        ".venv\\Scripts\\activate                     (Linux/macOS: source .venv/bin/activate)\n"
+        "pip install -r requirements.txt\n"
+        "uvicorn app:app --port 8000               -> documentación interactiva en http://127.0.0.1:8000/docs\n"
+        "python demo_servicio.py                   (en otra terminal: prueba con los 8 comentarios propios)\n"
+        "pytest -v                                 (pruebas automáticas, las mismas que corre la CI)\n\n"
+        "Reproducir la optimización (requiere TensorFlow, Python 3.12):\n"
+        "pip install -r requirements-optimizacion.txt\n"
+        "python optimizar.py && python verificar_vectorizado.py && python informe.py")
 consola(leer("evidencias/verificacion_vectorizado.txt"), "Verificación del vectorizado contra TextVectorization (verificar_vectorizado.py):")
 consola(leer("evidencias/demo_servicio.txt"), "Servicio levantado con uvicorn y probado por HTTP con los 8 comentarios propios de la Ev3 (demo_servicio.py):")
 p("El servicio predice las mismas clases que el modelo de la Ev3 en probar.py (6 de 8, mismos aciertos y mismos "
