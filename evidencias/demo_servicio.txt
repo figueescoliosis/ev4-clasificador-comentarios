@@ -1,0 +1,25 @@
+$ uvicorn app:app --port 8000
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+
+$ python demo_servicio.py
+GET /salud -> 200 {'estado': 'ok', 'modelo': 'modelo.onnx'} 
+
+ACIERTO esperado=bueno  predicho=bueno  b=0.99 m=0.01 n=0.00 | Compré la juguera para mi mamá y quedó feliz, muele hielo sin problema
+ACIERTO esperado=bueno  predicho=bueno  b=0.53 m=0.44 n=0.04 | El producto no fue malo, fue excelente
+ACIERTO esperado=malo   predicho=malo   b=0.32 m=0.62 n=0.06 | El producto fue malo, no excelente
+ACIERTO esperado=malo   predicho=malo   b=0.26 m=0.62 n=0.12 | Tres semanas esperando el despacho y al final me mandaron otro color
+ACIERTO esperado=malo   predicho=malo   b=0.06 m=0.72 n=0.22 | Buenísimo el secador, si lo que querías era quemarte el pelo
+FALLO   esperado=neutro predicho=bueno  b=0.50 m=0.41 n=0.09 | Los audífonos suenan decente, para el metro me sirven y ya
+FALLO   esperado=neutro predicho=malo   b=0.03 m=0.70 n=0.27 | Me llegó ayer, todavía no lo pruebo bien así que no puedo opinar mucho
+ACIERTO esperado=neutro predicho=neutro b=0.01 m=0.13 n=0.86 | El refrigerador enfría bien pero suena como camión, no sé si quedármelo
+
+Aciertos: 6/8
+
+POST /clasificar {"texto": ""} -> 422 String should have at least 1 character
+POST /clasificar {"texto": "    "} -> 422 Value error, el comentario no puede estar vacío ni ser solo espacios
+POST /clasificar {} -> 422 Field required
+
+$ curl -X POST localhost:8000/clasificar -H "Content-Type: application/json" --data-binary @ejemplo.json
+  (ejemplo.json = {"texto": "llegó al tiro y funciona bacán"})
+{"clase":"bueno","probabilidades":{"bueno":0.7642,"malo":0.2045,"neutro":0.0313}}

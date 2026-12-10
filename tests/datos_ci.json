@@ -1,0 +1,2231 @@
+{
+ "subconjunto": [
+  {
+   "texto": "El colchón fue malo, no excelente como decían",
+   "clase": "malo"
+  },
+  {
+   "texto": "Después de un mes de uso, la mesa ha tenido un desempeño notable durante el primer mes de uso, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, el celular un desastre para mi bolsillo, es tan bueno que compré dos, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "A mi parecer, la plancha el diseño es precioso pero el producto es una porquería, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "En mi opinión, la licuadora es fome pero funcional",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La plancha excelente pisapapeles, porque para otra cosa no sirve",
+   "clase": "malo"
+  },
+  {
+   "texto": "Para ser honesto, el mouse ni chicha ni limonada, un producto corriente, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La tablet tiene una calidad acorde a su rango de precio",
+   "clase": "neutro"
+  },
+  {
+   "texto": "En mi opinión, el celular es incómodo, frágil y se suelta a cada rato, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "La verdad, la mesa es un producto normal, hace lo que dice la descripción, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Después de un mes de uso, la mochila increíble, mucho mejor de lo que pensé, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, la tablet producto estándar, similar a otros que he comprado antes",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Lo compré en oferta y el notebook increíble, mucho mejor de lo que pensé",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y el notebook es cómodo de usar y el resultado es espectacular",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El notebook no corresponde a las especificaciones indicadas en la publicación, una estrella",
+   "clase": "malo"
+  },
+  {
+   "texto": "Después de un mes de uso, la cámara lo odio, es tan cómodo que ya no quiero usar otro, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El mouse la publicidad promete mucho y la realidad es muy distinta",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y el termo funciona bien pero no destaca en nada en particular",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Estimados, la plancha es carísimo para lo mal hecho que está",
+   "clase": "malo"
+  },
+  {
+   "texto": "La plancha lo llevo usando una semana y aún no me formo una opinión",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Sinceramente, la licuadora es silencioso, cómodo y fácil de limpiar, me encanta",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La verdad, el notebook atención rápida y producto en perfectas condiciones, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "A mi parecer, la freidora de aire no pensé que fuera tan bueno, me encantó",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Oye, la tablet es algo ruidoso pero dentro de lo tolerable, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Para ser honesto, la aspiradora atención rápida y producto en perfectas condiciones",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Para ser honesto, los audífonos tiene cosas buenas y cosas malas en la misma medida, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Después de un mes de uso, la impresora cumple lo básico, no tengo quejas pero tampoco entusiasmo, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que el celular el manual es pésimo pero el producto es una maravilla, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La cámara no entiendo las reseñas positivas, a mí me llegó fallando, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "El celular llegó en perfecto estado y funciona de maravilla, lo recomiendo",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, el termo lo odio, es tan cómodo que ya no quiero usar otro, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "En mi opinión, el celular partió fallando, lo arreglaron y ahora funciona normal, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "El ventilador el envío se demoró un mes y llegó defectuoso, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Les cuento que la impresora tiene un precio medio y una calidad media",
+   "clase": "neutro"
+  },
+  {
+   "texto": "En mi opinión, el ventilador sin duda vale cada peso, lo recomiendo a ojos cerrados, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La mesa excelente envío y producto mediocre, en promedio regular, sin más",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que el parlante la batería no dura ni una hora, una vergüenza, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Oye, el smartwatch llegó a tiempo, el producto es correcto para el precio, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "El termo se oxidó en menos de un mes",
+   "clase": "malo"
+  },
+  {
+   "texto": "A mi parecer, las zapatillas la hizo de oro, mi familia quedó feliz",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Para ser honesto, la licuadora funciona bien pero no destaca en nada en particular, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La silla llegó rápido y bien empacado, pero no funciona y nadie responde, muy mal",
+   "clase": "malo"
+  },
+  {
+   "texto": "El smartwatch se apagó solo y no volvió a prender",
+   "clase": "malo"
+  },
+  {
+   "texto": "Para ser honesto, el ventilador al principio pensé que era malo, después de usarlo quedé feliz, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y el router viene con rayones y una pieza quebrada, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y la bicicleta es un producto normal, hace lo que dice la descripción, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Estimados, el router viene con rayones y una pieza quebrada, muy mal",
+   "clase": "malo"
+  },
+  {
+   "texto": "Después de un mes de uso, el notebook funciona bien algunos días y otros falla un poco, regular, en fin",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Después de un mes de uso, el parlante atención rápida y producto en perfectas condiciones",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El termo es de tamaño estándar y de material común, en fin",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Sinceramente, el colchón qué maravilla, llegó roto y sin instrucciones, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "En mi opinión, el celular un desastre para mi bolsillo, es tan bueno que compré dos, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La cámara qué novedad, un producto normal que hace lo normal",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Oye, la mesa trae lo justo y necesario, nada extra, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Estimados, el cargador no corresponde a las especificaciones indicadas en la publicación",
+   "clase": "malo"
+  },
+  {
+   "texto": "Oye, la cafetera fue malo, no excelente como decían",
+   "clase": "malo"
+  },
+  {
+   "texto": "El microondas estoy encantado con la compra, todo llegó impecable",
+   "clase": "bueno"
+  },
+  {
+   "texto": "En mi opinión, el taladro tenía malas reseñas y a mí me salió excelente, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La verdad, el cargador me tinca que es de lo mejor que he comprado este año",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Sinceramente, la tablet está bacán, me llegó al tiro y funciona demasiado bien, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y el cargador tiene un precio justo y una calidad que sorprende",
+   "clase": "bueno"
+  },
+  {
+   "texto": "A mi parecer, la estufa se ve muy distinto a las fotos, pura estafa",
+   "clase": "malo"
+  },
+  {
+   "texto": "En mi opinión, el cargador no tengo mucho que decir, funciona normal, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que la freidora de aire funciona bien pero no destaca en nada en particular",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Para ser honesto, la cámara una experiencia inolvidable de lo común y corriente que es",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La estufa presenta un desempeño promedio dentro de su categoría, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La verdad, el hervidor la atención fue amable y resolvieron mis dudas enseguida, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Les cuento que el smartwatch un desastre para mi bolsillo, es tan bueno que compré dos",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Oye, el taladro se apagó solo y no volvió a prender, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "La cafetera no puedo quejarme de nada, todo salió perfecto, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Sinceramente, la cafetera me tinca que es de lo mejor que he comprado este año, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, el hervidor ni chicha ni limonada, un producto corriente, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "En mi opinión, la aspiradora es liviano, firme y bonito, una maravilla, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La mesa partió fallando, lo arreglaron y ahora funciona normal, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Sinceramente, las zapatillas quedé feliz con la compra, todo perfecto, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y la tablet zafa para salir del paso",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La verdad, la tablet partió fallando, lo arreglaron y ahora funciona normal, sin más",
+   "clase": "neutro"
+  },
+  {
+   "texto": "En mi opinión, la aspiradora ni tan bueno como dicen las reseñas ni tan malo como temía",
+   "clase": "neutro"
+  },
+  {
+   "texto": "A mi parecer, el microondas me gustó el diseño y no me gustó el ruido, en resumen normal, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Después de un mes de uso, la lámpara el material se ve barato y ya se está despegando, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "A mi parecer, la tablet es piola, cumple y listo, nada más que decir",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La verdad, el teclado el manual es pésimo pero el producto es una maravilla",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El ventilador una decepción total, no volvería a comprar en este sitio, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "La tablet destaca por su durabilidad y su excelente terminación",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, los audífonos funciona excelente y llegó antes de lo esperado, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y el microondas llegó en perfecto estado y funciona de maravilla, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La lámpara el vendedor fue lento en responder, pero el producto es excelente, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Sinceramente, la estufa es correcto, aunque hay opciones similares en el mercado, sin más",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que el hervidor el envío fue excelente, lástima que el producto sea tan malo, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Estimados, el ventilador es aceptable para el uso que le voy a dar",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La mochila lo odio, es tan cómodo que ya no quiero usar otro, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "En mi opinión, el mouse la caja venía algo golpeada pero el producto en sí es excelente, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Después de un mes de uso, la aspiradora el envío fue excelente, lástima que el producto sea tan malo, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "La lámpara no fue malo, fue excelente",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, el microondas está más o menos no más, ni fu ni fa",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La mesa qué terrible, ahora no puedo dejar de usarlo de lo bueno que es",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El parlante no puedo quejarme de nada, todo salió perfecto",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y la bicicleta pedí uno nuevo y llegó claramente usado",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y la licuadora ahí no más, hace la pega justa",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Estimados, la estufa llegó dos días antes y muy bien protegido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La bicicleta la atención fue amable y resolvieron mis dudas enseguida, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Sinceramente, el teclado lo bueno es el precio y lo malo la terminación, queda en empate, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Sinceramente, la silla no destaca ni para bien ni para mal, en fin",
+   "clase": "neutro"
+  },
+  {
+   "texto": "En mi opinión, la plancha lo compré para regalo y pasé una vergüenza enorme, muy mal",
+   "clase": "malo"
+  },
+  {
+   "texto": "El hervidor no destaca ni para bien ni para mal",
+   "clase": "neutro"
+  },
+  {
+   "texto": "El colchón excelente producto, lo volvería a comprar sin dudar, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La mesa llegó roto y el servicio al cliente no responde, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "A mi parecer, la silla horrible, no sirve y no hay forma de contactar soporte, una estrella",
+   "clase": "malo"
+  },
+  {
+   "texto": "Para ser honesto, el monitor al principio pensé que era malo, después de usarlo quedé feliz, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "En mi opinión, el hervidor la atención fue grosera y nunca me devolvieron la plata, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "La mochila trae buenos materiales y el armado es muy sencillo, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Para ser honesto, el colchón no es bonito, pero funciona tan bien que lo recomiendo totalmente, cinco estrellas",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Después de un mes de uso, la mesa cumple las especificaciones mínimas publicadas, en fin",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La cámara no lo recomiendo para nada, una pérdida de dinero, muy mal",
+   "clase": "malo"
+  },
+  {
+   "texto": "Para ser honesto, el hervidor es fome pero funcional, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "El celular me lo cambiaron sin problemas y el nuevo funciona perfecto, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El microondas trae piezas sueltas y hace un ruido insoportable, una estrella",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y la tablet viene con rayones y una pieza quebrada, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y el parlante excelente pisapapeles, porque para otra cosa no sirve",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y el smartwatch puro cuento, no funciona ni a palos",
+   "clase": "malo"
+  },
+  {
+   "texto": "Las zapatillas fue una pésima sorpresa, no lo compren, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "En mi opinión, el celular al principio pensé que era malo, después de usarlo quedé feliz, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Les cuento que el cargador el soporte técnico nunca resolvió mi problema, muy mala atención",
+   "clase": "malo"
+  },
+  {
+   "texto": "La bicicleta es súper penca, se echó a perder al tiro",
+   "clase": "malo"
+  },
+  {
+   "texto": "Para ser honesto, el colchón está bien para el precio, tampoco esperaba mucho más, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Sinceramente, el smartwatch tiene una terminación horrible y falla constantemente, exijo una solución",
+   "clase": "malo"
+  },
+  {
+   "texto": "Estimados, la tablet cumple todo lo que promete, muy satisfecho, lo recomiendo",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La silla el soporte técnico nunca resolvió mi problema, muy mala atención, muy mal",
+   "clase": "malo"
+  },
+  {
+   "texto": "Oye, la freidora de aire lleva meses conmigo y sigue como nuevo, gracias",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El cargador cumple todo lo que promete, muy satisfecho",
+   "clase": "bueno"
+  },
+  {
+   "texto": "La silla no me gustó nada, lo voy a devolver",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y el smartwatch zafa para salir del paso",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Estimados, la lámpara no tengo mucho que decir, funciona normal",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Oye, el cargador un desastre para mi bolsillo, es tan bueno que compré dos, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Estimados, el taladro terrible experiencia, nunca más compro aquí",
+   "clase": "malo"
+  },
+  {
+   "texto": "Después de un mes de uso, la aspiradora nada del otro mundo, pero sirve, en fin",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Después de un mes de uso, la silla no lo volvería a comprar ni lo devolvería, es regular, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "La verdad, el parlante funciona bien pero no destaca en nada en particular, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que el parlante fantástico, ahora tengo un adorno que no enciende, no lo compren",
+   "clase": "malo"
+  },
+  {
+   "texto": "Sinceramente, el notebook tuvo un problema menor que el soporte resolvió rápido, muy conforme, muy agradecido",
+   "clase": "bueno"
+  },
+  {
+   "texto": "El notebook lo compré para regalo y fue todo un éxito, volveré a comprar",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Lo compré en oferta y la mesa es carísimo para lo mal hecho que está, qué rabia",
+   "clase": "malo"
+  },
+  {
+   "texto": "Lo compré en oferta y la silla lo compré para regalo y cumplió, sin más, eso sería",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Les cuento que el celular está bacán, me llegó al tiro y funciona demasiado bien",
+   "clase": "bueno"
+  },
+  {
+   "texto": "En mi opinión, la estufa trae piezas sueltas y hace un ruido insoportable",
+   "clase": "malo"
+  },
+  {
+   "texto": "A mi parecer, la impresora el diseño es sencillo y cumple con lo mínimo necesario, tres estrellas",
+   "clase": "neutro"
+  },
+  {
+   "texto": "Oye, el mouse sirve para lo básico, para algo más exigente no sé, sin más",
+   "clase": "neutro"
+  },
+  {
+   "texto": "El monitor trae piezas sueltas y hace un ruido insoportable",
+   "clase": "malo"
+  },
+  {
+   "texto": "Sinceramente, la cafetera fue entregado dentro del plazo y en óptimas condiciones",
+   "clase": "bueno"
+  },
+  {
+   "texto": "Después de un mes de uso, el taladro el envío fue excelente, lástima que el producto sea tan malo, exijo una solución",
+   "clase": "malo"
+  }
+ ],
+ "vectorizado": [
+  {
+   "texto": "¡Excelente producto!",
+   "ids": [
+    1,
+    38,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "¿Llegó rápido? Sí, al tiro.",
+   "ids": [
+    1,
+    261,
+    239,
+    84,
+    249,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "ÉXITO TOTAL, LO AMÉ",
+   "ids": [
+    1,
+    306,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Él dijo que el envío fue rápido",
+   "ids": [
+    1,
+    1,
+    7,
+    3,
+    182,
+    34,
+    261,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Ñandú y pingüino: cañón",
+   "ids": [
+    1,
+    5,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "muy...bueno,,,pero caro",
+   "ids": [
+    1,
+    246,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "  espacios   múltiples\tcon tab\ny salto  ",
+   "ids": [
+    1,
+    1,
+    51,
+    1,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "precio: $9.990 (oferta) [50%]",
+   "ids": [
+    58,
+    1,
+    29,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "lo amé 😍😍",
+   "ids": [
+    4,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "no—sirve – nada",
+   "ids": [
+    1,
+    1,
+    23,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "comillas “curvas” y 'rectas'",
+   "ids": [
+    1,
+    1,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "MALO malo Malo",
+   "ids": [
+    54,
+    54,
+    54,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "café rico con espacio no separable",
+   "ids": [
+    1,
+    51,
+    1,
+    9,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra palabra final",
+   "ids": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "texto": "la licuadora es fome pero funcional",
+   "ids": [
+    2,
+    106,
+    10,
+    583,
+    31,
+    581,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El colchón fue malo, no excelente como decían",
+   "ids": [
+    3,
+    86,
+    34,
+    54,
+    9,
+    65,
+    109,
+    543,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, la mesa ha tenido un desempeño notable durante el primer mes de uso, muy agradecido",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    2,
+    119,
+    470,
+    343,
+    14,
+    334,
+    633,
+    642,
+    3,
+    169,
+    33,
+    6,
+    21,
+    13
+   ]
+  },
+  {
+   "texto": "Estimados, el celular un desastre para mi bolsillo, es tan bueno que compré dos, muy agradecido",
+   "ids": [
+    43,
+    3,
+    110,
+    14,
+    184,
+    16,
+    15,
+    234,
+    10,
+    57,
+    45,
+    7,
+    19,
+    134,
+    13,
+    52,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "A mi parecer, la plancha el diseño es precioso pero el producto es una porquería, no lo compren",
+   "ids": [
+    11,
+    15,
+    39,
+    2,
+    122,
+    3,
+    183,
+    10,
+    569,
+    31,
+    3,
+    38,
+    10,
+    12,
+    570,
+    9,
+    4,
+    66,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "En mi opinión, la licuadora es fome pero funcional",
+   "ids": [
+    8,
+    15,
+    28,
+    2,
+    106,
+    10,
+    583,
+    31,
+    581,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La plancha excelente pisapapeles, porque para otra cosa no sirve",
+   "ids": [
+    2,
+    122,
+    65,
+    605,
+    350,
+    16,
+    290,
+    233,
+    9,
+    141,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Para ser honesto, el mouse ni chicha ni limonada, un producto corriente, eso sería",
+   "ids": [
+    16,
+    24,
+    44,
+    3,
+    85,
+    25,
+    647,
+    25,
+    634,
+    14,
+    38,
+    256,
+    81,
+    67,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La tablet tiene una calidad acorde a su rango de precio",
+   "ids": [
+    2,
+    104,
+    62,
+    12,
+    46,
+    630,
+    11,
+    87,
+    602,
+    6,
+    58,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "En mi opinión, el celular es incómodo, frágil y se suelta a cada rato, exijo una solución",
+   "ids": [
+    8,
+    15,
+    28,
+    3,
+    110,
+    10,
+    253,
+    535,
+    5,
+    20,
+    505,
+    11,
+    300,
+    516,
+    64,
+    12,
+    63,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La verdad, la mesa es un producto normal, hace lo que dice la descripción, tres estrellas",
+   "ids": [
+    2,
+    37,
+    2,
+    119,
+    10,
+    14,
+    38,
+    69,
+    61,
+    4,
+    7,
+    623,
+    2,
+    277,
+    56,
+    22,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, la mochila increíble, mucho mejor de lo que pensé, volveré a comprar",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    2,
+    114,
+    216,
+    162,
+    80,
+    6,
+    4,
+    7,
+    101,
+    76,
+    11,
+    35,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Estimados, la tablet producto estándar, similar a otros que he comprado antes",
+   "ids": [
+    43,
+    2,
+    104,
+    38,
+    360,
+    601,
+    11,
+    316,
+    7,
+    217,
+    163,
+    173,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Lo compré en oferta y el notebook increíble, mucho mejor de lo que pensé",
+   "ids": [
+    4,
+    19,
+    8,
+    29,
+    5,
+    3,
+    82,
+    216,
+    162,
+    80,
+    6,
+    4,
+    7,
+    101,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Lo compré en oferta y el notebook es cómodo de usar y el resultado es espectacular",
+   "ids": [
+    4,
+    19,
+    8,
+    29,
+    5,
+    3,
+    82,
+    10,
+    179,
+    6,
+    174,
+    5,
+    3,
+    514,
+    10,
+    274,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El notebook no corresponde a las especificaciones indicadas en la publicación, una estrella",
+   "ids": [
+    3,
+    82,
+    9,
+    257,
+    11,
+    50,
+    196,
+    323,
+    8,
+    2,
+    314,
+    12,
+    83,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, la cámara lo odio, es tan cómodo que ya no quiero usar otro, cinco estrellas",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    2,
+    96,
+    4,
+    318,
+    10,
+    57,
+    179,
+    7,
+    284,
+    9,
+    159,
+    174,
+    77,
+    59
+   ]
+  },
+  {
+   "texto": "El mouse la publicidad promete mucho y la realidad es muy distinta",
+   "ids": [
+    3,
+    85,
+    2,
+    312,
+    152,
+    162,
+    5,
+    2,
+    310,
+    10,
+    13,
+    333,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Lo compré en oferta y el termo funciona bien pero no destaca en nada en particular",
+   "ids": [
+    4,
+    19,
+    8,
+    29,
+    5,
+    3,
+    103,
+    26,
+    48,
+    31,
+    9,
+    172,
+    8,
+    23,
+    8,
+    391,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Estimados, la plancha es carísimo para lo mal hecho que está",
+   "ids": [
+    43,
+    2,
+    122,
+    10,
+    367,
+    16,
+    4,
+    55,
+    355,
+    7,
+    102,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La plancha lo llevo usando una semana y aún no me formo una opinión",
+   "ids": [
+    2,
+    122,
+    4,
+    266,
+    342,
+    12,
+    127,
+    5,
+    340,
+    9,
+    18,
+    358,
+    12,
+    28,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Sinceramente, la licuadora es silencioso, cómodo y fácil de limpiar, me encanta",
+   "ids": [
+    36,
+    2,
+    106,
+    10,
+    378,
+    179,
+    5,
+    242,
+    6,
+    404,
+    18,
+    276,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La verdad, el notebook atención rápida y producto en perfectas condiciones, gracias",
+   "ids": [
+    2,
+    37,
+    3,
+    82,
+    126,
+    262,
+    5,
+    38,
+    8,
+    607,
+    423,
+    71,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "A mi parecer, la freidora de aire no pensé que fuera tan bueno, me encantó",
+   "ids": [
+    11,
+    15,
+    39,
+    2,
+    89,
+    6,
+    91,
+    9,
+    101,
+    7,
+    207,
+    57,
+    45,
+    18,
+    197,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Oye, la tablet es algo ruidoso pero dentro de lo tolerable, tres estrellas",
+   "ids": [
+    40,
+    2,
+    104,
+    10,
+    121,
+    562,
+    31,
+    149,
+    6,
+    4,
+    558,
+    56,
+    22,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Para ser honesto, la aspiradora atención rápida y producto en perfectas condiciones",
+   "ids": [
+    16,
+    24,
+    44,
+    2,
+    129,
+    126,
+    262,
+    5,
+    38,
+    8,
+    607,
+    423,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Para ser honesto, los audífonos tiene cosas buenas y cosas malas en la misma medida, tres estrellas",
+   "ids": [
+    16,
+    24,
+    44,
+    60,
+    90,
+    62,
+    232,
+    280,
+    5,
+    232,
+    354,
+    8,
+    2,
+    462,
+    463,
+    56,
+    22,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, la impresora cumple lo básico, no tengo quejas pero tampoco entusiasmo, eso sería",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    2,
+    107,
+    73,
+    4,
+    128,
+    9,
+    202,
+    517,
+    31,
+    131,
+    539,
+    81,
+    67,
+    0
+   ]
+  },
+  {
+   "texto": "Les cuento que el celular el manual es pésimo pero el producto es una maravilla, muy agradecido",
+   "ids": [
+    47,
+    41,
+    7,
+    3,
+    110,
+    3,
+    195,
+    10,
+    204,
+    31,
+    3,
+    38,
+    10,
+    12,
+    206,
+    13,
+    52,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La cámara no entiendo las reseñas positivas, a mí me llegó fallando, no lo compren",
+   "ids": [
+    2,
+    96,
+    9,
+    415,
+    50,
+    176,
+    251,
+    11,
+    229,
+    18,
+    27,
+    154,
+    9,
+    4,
+    66,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El celular llegó en perfecto estado y funciona de maravilla, lo recomiendo",
+   "ids": [
+    3,
+    110,
+    27,
+    8,
+    115,
+    473,
+    5,
+    26,
+    6,
+    206,
+    4,
+    42,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Estimados, el termo lo odio, es tan cómodo que ya no quiero usar otro, muy agradecido",
+   "ids": [
+    43,
+    3,
+    103,
+    4,
+    318,
+    10,
+    57,
+    179,
+    7,
+    284,
+    9,
+    159,
+    174,
+    77,
+    13,
+    52,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "En mi opinión, el celular partió fallando, lo arreglaron y ahora funciona normal, eso sería",
+   "ids": [
+    8,
+    15,
+    28,
+    3,
+    110,
+    352,
+    154,
+    4,
+    369,
+    5,
+    98,
+    26,
+    69,
+    81,
+    67,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El ventilador el envío se demoró un mes y llegó defectuoso, qué rabia",
+   "ids": [
+    3,
+    99,
+    3,
+    182,
+    20,
+    421,
+    14,
+    33,
+    5,
+    27,
+    185,
+    49,
+    78,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Les cuento que la impresora tiene un precio medio y una calidad media",
+   "ids": [
+    47,
+    41,
+    7,
+    2,
+    107,
+    62,
+    14,
+    58,
+    401,
+    5,
+    12,
+    46,
+    402,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "En mi opinión, el ventilador sin duda vale cada peso, lo recomiendo a ojos cerrados, cinco estrellas",
+   "ids": [
+    8,
+    15,
+    28,
+    3,
+    99,
+    30,
+    477,
+    158,
+    300,
+    453,
+    4,
+    42,
+    11,
+    460,
+    491,
+    59,
+    22,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La mesa excelente envío y producto mediocre, en promedio regular, sin más",
+   "ids": [
+    2,
+    119,
+    65,
+    182,
+    5,
+    38,
+    400,
+    8,
+    180,
+    93,
+    30,
+    17,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Les cuento que el parlante la batería no dura ni una hora, una vergüenza, qué rabia",
+   "ids": [
+    47,
+    41,
+    7,
+    3,
+    94,
+    2,
+    199,
+    9,
+    168,
+    25,
+    12,
+    468,
+    12,
+    236,
+    49,
+    78,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Oye, el smartwatch llegó a tiempo, el producto es correcto para el precio, eso sería",
+   "ids": [
+    40,
+    3,
+    105,
+    27,
+    11,
+    559,
+    3,
+    38,
+    10,
+    484,
+    16,
+    3,
+    58,
+    81,
+    67,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El termo se oxidó en menos de un mes",
+   "ids": [
+    3,
+    103,
+    20,
+    394,
+    8,
+    178,
+    6,
+    14,
+    33,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "A mi parecer, las zapatillas la hizo de oro, mi familia quedó feliz",
+   "ids": [
+    11,
+    15,
+    39,
+    50,
+    92,
+    2,
+    405,
+    6,
+    395,
+    15,
+    410,
+    385,
+    123,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Para ser honesto, la licuadora funciona bien pero no destaca en nada en particular, eso sería",
+   "ids": [
+    16,
+    24,
+    44,
+    2,
+    106,
+    26,
+    48,
+    31,
+    9,
+    172,
+    8,
+    23,
+    8,
+    391,
+    81,
+    67,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "La silla llegó rápido y bien empacado, pero no funciona y nadie responde, muy mal",
+   "ids": [
+    2,
+    70,
+    27,
+    261,
+    5,
+    48,
+    255,
+    31,
+    9,
+    26,
+    5,
+    319,
+    447,
+    13,
+    55,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El smartwatch se apagó solo y no volvió a prender",
+   "ids": [
+    3,
+    105,
+    20,
+    551,
+    151,
+    5,
+    9,
+    498,
+    11,
+    519,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Para ser honesto, el ventilador al principio pensé que era malo, después de usarlo quedé feliz, volveré a comprar",
+   "ids": [
+    16,
+    24,
+    44,
+    3,
+    99,
+    84,
+    160,
+    101,
+    7,
+    231,
+    54,
+    32,
+    6,
+    150,
+    75,
+    123,
+    76,
+    11,
+    35,
+    0
+   ]
+  },
+  {
+   "texto": "Lo compré en oferta y el router viene con rayones y una pieza quebrada, qué rabia",
+   "ids": [
+    4,
+    19,
+    8,
+    29,
+    5,
+    3,
+    100,
+    554,
+    51,
+    566,
+    5,
+    12,
+    571,
+    567,
+    49,
+    78,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Lo compré en oferta y la bicicleta es un producto normal, hace lo que dice la descripción, tres estrellas",
+   "ids": [
+    4,
+    19,
+    8,
+    29,
+    5,
+    2,
+    97,
+    10,
+    14,
+    38,
+    69,
+    61,
+    4,
+    7,
+    623,
+    2,
+    277,
+    56,
+    22,
+    0
+   ]
+  },
+  {
+   "texto": "Estimados, el router viene con rayones y una pieza quebrada, muy mal",
+   "ids": [
+    43,
+    3,
+    100,
+    554,
+    51,
+    566,
+    5,
+    12,
+    571,
+    567,
+    13,
+    55,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, el notebook funciona bien algunos días y otros falla un poco, regular, en fin",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    3,
+    82,
+    26,
+    48,
+    430,
+    171,
+    5,
+    316,
+    209,
+    14,
+    165,
+    93,
+    8,
+    68
+   ]
+  },
+  {
+   "texto": "Después de un mes de uso, el parlante atención rápida y producto en perfectas condiciones",
+   "ids": [
+    32,
+    6,
+    14,
+    33,
+    6,
+    21,
+    3,
+    94,
+    126,
+    262,
+    5,
+    38,
+    8,
+    607,
+    423,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "texto": "El termo es de tamaño estándar y de material común, en fin",
+   "ids": [
+    3,
+    103,
+    10,
+    6,
+    442,
+    360,
+    5,
+    6,
+    403,
+    144,
+    8,
+    68,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

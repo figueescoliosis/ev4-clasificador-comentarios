@@ -1,0 +1,8 @@
+# servicio y pruebas (lo que instala la CI): sin TensorFlow
+fastapi
+uvicorn
+onnxruntime
+numpy
+pydantic>=2
+pytest
+httpx

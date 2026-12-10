@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+artefactos/*.keras
+artefactos/*.h5
+artefactos/uvicorn.log
+Informe_Ev4.docx

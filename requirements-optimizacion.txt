@@ -1,0 +1,6 @@
+# solo para optimizar.py y verificar_vectorizado.py (Python 3.12)
+-r requirements.txt
+tensorflow
+tf2onnx
+onnx
+scikit-learn

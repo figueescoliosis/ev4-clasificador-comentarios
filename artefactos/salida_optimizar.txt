@@ -1,0 +1,196 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796872049.980959    3716 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796872056.726776    3716 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+E0000 00:00:1796872065.036693    3716 util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+Base Keras (.keras, con optimizador)   acc=0.9767     502.7 KB  media=131.47 ms  p95=161.78 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at 'C:\Users\kripi\AppData\Local\Temp\tmpprkdhhwc'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_12')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  2514660757136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660765200: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660755216: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660769424: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660766544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660764816: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660768656: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660759824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660767312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:468: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+TFLite float32 (referencia)            acc=0.9767     164.1 KB  media=  0.14 ms  p95=  0.25 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at 'C:\Users\kripi\AppData\Local\Temp\tmp466zy5_i'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_12')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  2514660757136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660765200: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660755216: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660769424: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660766544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660764816: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660768656: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660759824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660767312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:468: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+TFLite dynamic range (int8)            acc=0.9767      55.6 KB  media=  0.15 ms  p95=  0.25 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_1' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Saved artifact at 'C:\Users\kripi\AppData\Local\Temp\tmp4dmgk02h'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 20), dtype=tf.int32, name='keras_tensor_12')
+Output Type:
+  TensorSpec(shape=(1, 3), dtype=tf.float32, name=None)
+Captures:
+  2514660757136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660765200: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660755216: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660769424: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660766544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660764816: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660768656: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660759824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  2514660767312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:468: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+TFLite float16                         acc=0.9767      89.5 KB  media=  0.26 ms  p95=  0.47 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_2' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Poda 50 % + fine-tuning (.keras)       acc=0.9867     487.4 KB  media=133.94 ms  p95=162.43 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_3' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Poda 80 % + fine-tuning (.keras)       acc=0.9800     487.4 KB  media=145.68 ms  p95=161.99 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_4' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+Poda 95 % + fine-tuning (.keras)       acc=0.5833     487.4 KB  media=145.72 ms  p95=170.35 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed GatherV2 sequential/lstm/AssignVariableOp
+WARNING:tensorflow:From C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tf2onnx\tf_loader.py:192: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tf2onnx\tf_loader.py:192: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tf2onnx\tf_loader.py:834: The name tf.train.export_meta_graph is deprecated. Please use tf.compat.v1.train.export_meta_graph instead.
+
+WARNING:tensorflow:From C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\tf2onnx\tf_loader.py:834: The name tf.train.export_meta_graph is deprecated. Please use tf.compat.v1.train.export_meta_graph instead.
+
+ONNX float32 (ONNX Runtime)            acc=0.9767     167.9 KB  media=  1.47 ms  p95=  2.33 ms
+C:\Users\kripi\Desktop\machine learning\Ev4_Figueroa_Cid\.venv\Lib\site-packages\keras\src\layers\layer.py:1102: UserWarning: Layer 'lstm_5' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed GatherV2 sequential_5/lstm_5/AssignVariableOp
+ONNX float32 + embedding recortado (649) acc=0.9767      84.9 KB  media=  1.48 ms  p95=  2.30 ms
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Inference failed or unsupported type to quantize for tensor 'sequential_5/lstm_5/ExpandDims:0', type is tensor_type {
+  elem_type: 9
+  shape {
+    dim {
+      dim_param: "unk__785"
+    }
+    dim {
+      dim_value: 20
+    }
+    dim {
+      dim_value: 1
+    }
+  }
+}
+.
+ONNX int8 dinámico + embedding recortado acc=0.9767      47.1 KB  media=  1.45 ms  p95=  2.24 ms
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tensorflow:Issue encountered when serializing table_initializer.
+Type is unsupported, or the types of the items don't match field type in CollectionDef. Note this is a warning and probably safe to ignore.
+'NoneType' object has no attribute 'name'
+WARNING:tf2onnx.tf_loader:TF freezing failed. Attempting to fix freezing errors.
+WARNING:tf2onnx.tf_loader:Removed GatherV2 sequential_4/lstm_4/AssignVariableOp
+
+{"cpu": "Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz", "ram_gb": "31,9", "so": "Windows-10-10.0.19045-SP0", "python": "3.12.10", "tensorflow": "2.22.0", "keras": "3.16.0", "onnxruntime": "1.32.0", "tf2onnx": "1.17.0"}
+Base Keras (.keras, con optimizador)      +0.00 pp   306.4 %  C=✔ V=✘ R=✘
+TFLite float32 (referencia)               +0.00 pp   100.0 %  C=✔ V=✔ R=✘
+TFLite dynamic range (int8)               +0.00 pp    33.9 %  C=✔ V=✔ R=✔
+TFLite float16                            +0.00 pp    54.6 %  C=✔ V=✔ R=✘
+Poda 50 % + fine-tuning (.keras)          +1.00 pp   297.1 %  C=✔ V=✘ R=✘
+Poda 80 % + fine-tuning (.keras)          +0.33 pp   297.1 %  C=✔ V=✘ R=✘
+Poda 95 % + fine-tuning (.keras)         -39.33 pp   297.1 %  C=✘ V=✘ R=✘
+ONNX float32 (ONNX Runtime)               +0.00 pp   102.3 %  C=✔ V=✔ R=✘
+ONNX float32 + embedding recortado (649)  +0.00 pp    51.8 %  C=✔ V=✔ R=✘
+ONNX int8 dinámico + embedding recortado  +0.00 pp    28.7 %  C=✔ V=✔ R=✔

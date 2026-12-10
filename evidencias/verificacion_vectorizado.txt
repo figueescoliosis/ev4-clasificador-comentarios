@@ -1,0 +1,13 @@
+X_test            : 300/300 idénticos
+dataset completo  : 1500/1500 idénticos
+casos especiales  : 15/15 idénticos
+
+Ejemplos (texto -> ids Keras = ids servicio):
+  '¡Excelente producto!'                   -> [1, 38]
+  '¿Llegó rápido? Sí, al tiro.'            -> [1, 261, 239, 84, 249]
+  'ÉXITO TOTAL, LO AMÉ'                    -> [1, 306, 4, 1]
+  'Él dijo que el envío fue rápido'        -> [1, 1, 7, 3, 182, 34, 261]
+  'Ñandú y pingüino: cañón'                -> [1, 5, 1, 1]
+  'muy...bueno,,,pero caro'                -> [1, 246]
+
+Guardado tests/datos_ci.json: [55 46 49] por clase en el subconjunto
