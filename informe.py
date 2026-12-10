@@ -318,6 +318,11 @@ tabla(["Prueba", "Qué verifica", "Umbral y justificación"], [
     ["test_latencia_p95", "p95 de 200 peticiones HTTP completas (incluye FastAPI)", "≤ 20 ms: criterio de velocidad"],
     ["test_tamano_modelo", "Tamaño del archivo del modelo", "≤ 82 KB: 50 % de la referencia TFLite float32"],
 ], chica=True)
+if os.path.exists("evidencias/github_actions.jpg"):
+    from docx.shared import Cm
+    doc.add_picture("evidencias/github_actions.jpg", width=Cm(16))
+    par = doc.add_paragraph(); r = par.add_run("Historial de GitHub Actions: #1 exitosa, #2 fallida a propósito con el "
+                                               "modelo podado al 95 %, #3 exitosa después de revertir."); r.italic = True; r.font.size = Pt(9)
 for clave, titulo in [("ok", "Ejecución exitosa"), ("falla", "Ejecución fallida provocada a propósito")]:
     e = CI.get(clave, {})
     p(f"{titulo}: ", None).runs[0].bold = True

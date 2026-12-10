@@ -1,0 +1,13 @@
+{
+ "repo": "https://github.com/figueescoliosis/ev4-clasificador-comentarios",
+ "ok": {
+  "descripcion": "Commit 94170ea (servicio con el modelo ONNX int8): las 75 pruebas pasan; accuracy del subconjunto 0,98, p95 de 3,51 ms en el runner de GitHub y modelo de 47,1 KB. Después de revertir la falla (commit ddc3efb) la CI vuelve a verde.",
+  "url": "https://github.com/figueescoliosis/ev4-clasificador-comentarios/actions/runs/48469105068 (y https://github.com/figueescoliosis/ev4-clasificador-comentarios/actions/runs/48469334568 tras revertir)",
+  "log": "tests/test_servicio.py::test_salud PASSED\ntests/test_servicio.py::test_formato_respuesta PASSED\ntests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo0] PASSED\ntests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo1] PASSED\ntests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo2] PASSED\ntests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo3] PASSED\ntests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo4] PASSED\ntests/test_servicio.py::test_accuracy_minima accuracy subconjunto fijo (150): 0.9800\nPASSED\ntests/test_servicio.py::test_latencia_p95 latencia p95: 3.51 ms\nPASSED\ntests/test_servicio.py::test_tamano_modelo tamaño modelo: 47.1 KB\nPASSED\n======================== 75 passed, 1 warning in 1.81s ========================="
+ },
+ "falla": {
+  "descripcion": "Commit 3b9e544: se reemplazó modelo/modelo.onnx por la versión podada al 95 %. El servicio sigue respondiendo con el formato correcto y rápido (p95 3,04 ms), pero la CI detecta la regresión: el accuracy cae a 0,5733 (< 0,95) y el modelo pesa 169,4 KB (> 82 KB), así que el pipeline queda en rojo y el cambio no debería llegar a producción.",
+  "url": "https://github.com/figueescoliosis/ev4-clasificador-comentarios/actions/runs/48469200999",
+  "log": "tests/test_servicio.py::test_accuracy_minima accuracy subconjunto fijo (150): 0.5733\nFAILED\ntests/test_servicio.py::test_latencia_p95 latencia p95: 3.04 ms\ntests/test_servicio.py::test_tamano_modelo tamaño modelo: 169.4 KB\nFAILED\n        print(f\"accuracy subconjunto fijo ({len(sub)}): {acc:.4f}\")\nE       assert np.float64(0.5733333333333334) >= 0.95\n        print(f\"tamaño modelo: {kb:.1f} KB\")\nE       assert 169.4072265625 <= 82\nFAILED tests/test_servicio.py::test_accuracy_minima - assert np.float64(0.5733333333333334) >= 0.95\nFAILED tests/test_servicio.py::test_tamano_modelo - assert 169.4072265625 <= 82\n=================== 2 failed, 73 passed, 1 warning in 1.59s ===================="
+ }
+}
